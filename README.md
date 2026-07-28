@@ -4,7 +4,24 @@ Mathematics and Computer Science student at **École Polytechnique**, interested
 
 🔭 Currently a Data Analyst Intern at **British American Tobacco**, building order-processing automation for the Trade team
 
+🌱 Working on a study of how activation function choice affects convergence in neural networks
+
 📫 [LinkedIn](https://linkedin.com/in/alesyakochenko) · kochenkoalesya@gmail.com
+
+---
+
+### Projects
+
+**[vessel-power-regression](https://github.com/akochenko/vessel-power-regression)** — Predicting ship power consumption from derived speed through water. Vector decomposition to recover speed through water from speed over ground and sea currents, then linear vs. polynomial regression.
+`Python` `Pandas` `scikit-learn`
+
+**[python-auth-system](https://github.com/akochenko/python-auth-system)** — Flask authentication with bcrypt hashing, login rate limiting to blunt brute-force attempts, and email account activation using cryptographically secure tokens.
+`Python` `Flask` `MySQL` `bcrypt`
+
+**[gastrogo](https://github.com/akochenko/gastrogo)** — Full-stack food delivery platform built without a framework: hand-rolled routing, sessions, and a normalised ten-table schema with a self-referencing category tree.
+`PHP` `MySQL` `PDO`
+
+---
 
 ### Languages and tools
 
