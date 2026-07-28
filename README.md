@@ -11,6 +11,8 @@ Mathematics and Computer Science student at **École Polytechnique**, interested
 ---
 
 ### Projects
+**[neural-network-activation-study](https://github.com/akochenko/neural-network-activation-study)** — How activation function choice affects backpropagation and convergence. Backprop derived by hand, implemented in NumPy, and validated against the hand-computed gradients.
+`Python` `NumPy` `Matplotlib`
 
 **[vessel-power-regression](https://github.com/akochenko/vessel-power-regression)** — Predicting ship power consumption from derived speed through water. Vector decomposition to recover speed through water from speed over ground and sea currents, then linear vs. polynomial regression.
 `Python` `Pandas` `scikit-learn`
