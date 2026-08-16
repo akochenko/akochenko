@@ -2,11 +2,11 @@
 
 Mathematics and Computer Science student at **École Polytechnique**, interested in applied machine learning and backend systems.
 
-🔭 Currently a Data Analyst Intern at **British American Tobacco**, building order-processing automation for the Trade team
+Most recently interned at **British American Tobacco** as a Data Analyst, built order-processing automation for the Trade team
 
-🌱 Working on a study of how activation function choice affects convergence in neural networks
+Working on a study of how activation function choice affects convergence in neural networks
 
-📫 [LinkedIn](https://linkedin.com/in/alesyakochenko) · kochenkoalesya@gmail.com
+[LinkedIn](https://linkedin.com/in/alesyakochenko) · kochenkoalesya@gmail.com
 
 ---
 
