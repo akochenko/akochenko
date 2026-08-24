@@ -4,7 +4,7 @@ Mathematics and Computer Science student at **École Polytechnique**, interested
 
 Most recently interned at **British American Tobacco** as a Data Analyst, built order-processing automation for the Trade team
 
-Working on a study of how activation function choice affects convergence in neural networks
+Building an ML pipeline that predicts molecular mutagenicity from chemical structure, using scaffold-based splitting to test generalisation to unseen scaffolds
 
 [LinkedIn](https://linkedin.com/in/alesyakochenko) · kochenkoalesya@gmail.com
 
